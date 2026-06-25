@@ -27,11 +27,6 @@ It is designed to match a premium portfolio layout with pixel‑perfect alignmen
 - Fully responsive on mobile, tablet, and desktop  
 - Layout stays consistent with the reference image on all screen sizes
 
-### 🔥 Firebase Integration
-- Firebase initialized using environment variables
-- Supports Authentication / Firestore (depending on your setup)
-- Secure `.env` usage (keys not included in repo)
-
 ---
 
 ## 📁 Project Structure
